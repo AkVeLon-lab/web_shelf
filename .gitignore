@@ -1,0 +1,12 @@
+# Зависимости и результаты сборки
+node_modules/
+dist/
+dist-ssr/
+coverage/
+*.tsbuildinfo
+
+# Секреты и локальные настройки
+.env
+!.env.example
+
+
